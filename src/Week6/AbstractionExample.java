@@ -31,5 +31,24 @@ hiding implementation,showing only essential parts
 Note:
 if there is 1 abstract class or 1 interface
 there should be atleast 1 class which implements it
+------------------------------------------------------------------------------
+Abstract class
 
+can have instance variables
+contain constructor
+supports only single inheritance
+uses extends keywords
+can have abstract or concrete keywords
+instance and static variable
+cannot create object
+--------------------------------------------------------------------------------
+Interface
+
+only public static final variable
+no constructor
+supports multiple inheritance
+uses implements keywords
+can have abstract and private,default,static keywords
+constants only
+cannot create object
  */
