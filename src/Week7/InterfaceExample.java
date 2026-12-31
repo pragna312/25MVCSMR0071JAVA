@@ -2,6 +2,9 @@ package Week7;
 
 interface Flyable{
     void fly();
+    default void eat(){
+        System.out.println("I know how to eat.");
+    }
 }
 
 class robo implements Flyable{
