@@ -31,3 +31,8 @@ public class InterfaceExample {
         obj2.fly();
     }
 }
+
+/*
+concrete-Full implementation
+abstract-no implementation
+ */
